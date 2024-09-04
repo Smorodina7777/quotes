@@ -30,5 +30,5 @@ ax.pie(sizes, labels=labels, autopct='%1.1f%%', startangle=140)
 ax.axis('equal')  # Equal aspect ratio ensures that pie is drawn as a circle.
 
 plt.title('Доля продаж каждого продавца')
-plt.show()
 plt.savefig("graph.png")
+plt.show()
