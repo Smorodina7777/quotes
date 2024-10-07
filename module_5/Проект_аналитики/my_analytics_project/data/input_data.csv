@@ -1,0 +1,51 @@
+id,product,category,quantity,order_date,price,total_price,order_status
+1,Laptop,Electronics,1,2023-10-01,1500.00,1500.00,Delivered
+2,Smartphone,Electronics,2,2023-10-02,800.00,1600.00,Delivered
+3,T-Shirt,Clothing,3,2023-10-03,20.00,60.00,Delivered
+4,Coffee Maker,Appliances,1,2023-10-04,120.00,120.00,Delivered
+5,Running Shoes,Clothing,2,2023-10-05,70.00,140.00,Delivered
+6,Blender,Appliances,1,2023-10-06,80.00,80.00,Delivered
+7,Headphones,Electronics,1,2023-10-07,150.00,150.00,Delivered
+8,Jeans,Clothing,1,2023-10-08,50.00,50.00,Delivered
+9,Microwave,Appliances,1,2023-10-09,100.00,100.00,Delivered
+10,Tablet,Electronics,1,2023-10-10,300.00,300.00,Delivered
+11,Sneakers,Clothing,2,2023-10-11,60.00,120.00,Delivered
+12,Toaster,Appliances,1,2023-10-12,40.00,40.00,Delivered
+13,Monitor,Electronics,1,2023-10-13,250.00,250.00,Delivered
+14,Jacket,Clothing,1,2023-10-14,80.00,80.00,Delivered
+15,Vacuum Cleaner,Appliances,1,2023-10-15,150.00,150.00,Delivered
+16,Smart Watch,Electronics,1,2023-10-16,200.00,200.00,Delivered
+17,Sweater,Clothing,1,2023-10-17,40.00,40.00,Delivered
+18,Air Fryer,Appliances,1,2023-10-18,100.00,100.00,Delivered
+19,Earbuds,Electronics,1,2023-10-19,50.00,50.00,Delivered
+20,Shirt,Clothing,2,2023-10-20,30.00,60.00,Delivered
+21,Coffee Grinder,Appliances,1,2023-10-21,30.00,30.00,Delivered
+22,Keyboard,Electronics,1,2023-10-22,50.00,50.00,Delivered
+23,Pants,Clothing,1,2023-10-23,40.00,40.00,Delivered
+24,Blender,Appliances,1,2023-10-24,80.00,80.00,Delivered
+25,Mouse,Electronics,1,2023-10-25,20.00,20.00,Delivered
+26,Hoodie,Clothing,1,2023-10-26,50.00,50.00,Delivered
+27,Toaster Oven,Appliances,1,2023-10-27,60.00,60.00,Delivered
+28,Speaker,Electronics,1,2023-10-28,100.00,100.00,Delivered
+29,Dress,Clothing,1,2023-10-29,60.00,60.00,Delivered
+30,Food Processor,Appliances,1,2023-10-30,120.00,120.00,Delivered
+31,Camera,Electronics,1,2023-10-31,400.00,400.00,Delivered
+32,Shorts,Clothing,2,2023-11-01,30.00,60.00,Delivered
+33,Mixer,Appliances,1,2023-11-02,50.00,50.00,Delivered
+34,Printer,Electronics,1,2023-11-03,150.00,150.00,Delivered
+35,Skirt,Clothing,1,2023-11-04,40.00,40.00,Delivered
+36,Slow Cooker,Appliances,1,2023-11-05,80.00,80.00,Delivered
+37,Router,Electronics,1,2023-11-06,80.00,80.00,Delivered
+38,Scarf,Clothing,1,2023-11-07,20.00,20.00,Delivered
+39,Rice Cooker,Appliances,1,2023-11-08,50.00,50.00,Delivered
+40,Webcam,Electronics,1,2023-11-09,40.00,40.00,Delivered
+41,Gloves,Clothing,1,2023-11-10,15.00,15.00,Delivered
+42,Pressure Cooker,Appliances,1,2023-11-11,100.00,100.00,Delivered
+43,External Hard Drive,Electronics,1,2023-11-12,100.00,100.00,Delivered
+44,Hat,Clothing,1,2023-11-13,20.00,20.00,Delivered
+45,Waffle Maker,Appliances,1,2023-11-14,40.00,40.00,Delivered
+46,Gaming Mouse,Electronics,1,2023-11-15,50.00,50.00,Delivered
+47,Socks,Clothing,2,2023-11-16,10.00,20.00,Delivered
+48,Juicer,Appliances,1,2023-11-17,60.00,60.00,Delivered
+49,Power Bank,Electronics,1,2023-11-18,30.00,30.00,Delivered
+50,Belt,Clothing,1,2023-11-19,20.00,20.00,Delivered

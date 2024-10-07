@@ -1,0 +1,13 @@
+----------------------------------------------------------------
+Fri Oct 04 13:41:23 NOVT 2024:
+Booting Derby version The Apache Software Foundation - Apache Derby - 10.14.2.0 - (1828579): instance a816c00e-0192-5642-f983-000002291f30 
+on database directory /mnt/c/Users/Lena/da_plus_bigdata_de_lab/module_2/1_Python_глазами_инженера_и_аналитика_данных/4_Jupyter_Notebook_Интерактивная_площадка_для_анализа_данных/srez2/metastore_db with class loader jdk.internal.loader.ClassLoaders$AppClassLoader@5ffd2b27 
+Loaded from file:/home/smorodina7777/.virtualenvs/4_Jupyter_Notebook_%d0%98%d0%bd%d1%82%d0%b5%d1%80%d0%b0%d0%ba%d1%82%d0%b8%d0%b2%d0%bd%d0%b0%d1%8f_%d0%bf%d0%bb%d0%be%d1%89%d0%b0%d0%b4%d0%ba%d0%b0_%d0%b4%d0%bb%d1%8f_%d0%b0%d0%bd%d0%b0%d0%bb%d0%b8%d0%b7%d0%b0_%d0%b4%d0%b0%d0%bd%d0%bd%d1%8b%d1%85/lib/python3.11/site-packages/pyspark/jars/derby-10.14.2.0.jar
+java.vendor=Debian
+java.runtime.version=17.0.12+7-Debian-2deb12u1
+user.dir=/mnt/c/Users/Lena/da_plus_bigdata_de_lab/module_2/1_Python_глазами_инженера_и_аналитика_данных/4_Jupyter_Notebook_Интерактивная_площадка_для_анализа_данных/srez2
+os.name=Linux
+os.arch=amd64
+os.version=5.15.153.1-microsoft-standard-WSL2
+derby.system.home=null
+Database Class Loader started - derby.database.classpath=''
