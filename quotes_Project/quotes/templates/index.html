@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Random Quote</title>
+</head>
+<body>
+    {% if quote %}
+        <h1>{{ quote.text }}</h1>
+        <p>Источник: {{ quote.source }}</p>
+        <p>Просмотров: {{ quote.views_count }}</p>
+        <button onclick="like()">Лайк</button>
+        <button onclick="dislike()">Дизлайк</button>
+    {% else %}
+        <p>Нет доступных цитат.</p>
+    {% endif %}
+</body>
+</html>
